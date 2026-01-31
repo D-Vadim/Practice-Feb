@@ -1,0 +1,40 @@
+.file-uploader {
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: var(--color-surface);
+}
+
+.file-uploader:hover:not(.disabled) {
+  border-color: var(--color-primary);
+  background-color: rgba(32, 128, 141, 0.05);
+}
+
+.file-uploader.drag-active {
+  border-color: var(--color-primary);
+  background-color: rgba(32, 128, 141, 0.1);
+  transform: scale(1.02);
+}
+
+.file-uploader.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.file-uploader p {
+  margin: 0.5rem 0;
+  color: var(--color-text);
+}
+
+.upload-hint {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}

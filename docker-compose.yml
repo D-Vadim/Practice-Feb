@@ -1,0 +1,18 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  bookshelf-app:
+    build: .
+    container_name: bookshelf-detection
+    ports:
+      - "5000:5000"  # Backend API
+      - "3000:3000"  # Frontend
+    volumes:
+      - ./models:/app/models  # Модели
+      - ./backend/uploads:/app/backend/uploads  # Загрузки
+      - ./backend/results:/app/backend/results  # Результаты
+    environment:
+      - FLASK_ENV=production
+      - REACT_APP_API_URL=http://localhost:5000/api
+    restart: unless-stopped

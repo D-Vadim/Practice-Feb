@@ -1,0 +1,7 @@
+names:
+  0: book
+nc: 1
+train: C:\Users\Lenovo\Desktop\MTUCI\Practice NN 2026\Project NN bookshelf\dataset_split\train\images
+val: C:\Users\Lenovo\Desktop\MTUCI\Practice NN 2026\Project NN bookshelf\dataset_split\val\images
+test: C:\Users\Lenovo\Desktop\MTUCI\Practice NN 2026\Project NN bookshelf\dataset_split\test\images
+

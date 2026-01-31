@@ -1,0 +1,229 @@
+# .gitignore
+
+# ============================================
+# Python
+# ============================================
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.env.local
+
+# ============================================
+# ML Models & Weights (большие файлы)
+# ============================================
+# Исключаем все .pt файлы в корне
+/*.pt
+yolov8*.pt
+yolov11*.pt
+rtdetr*.pt
+
+# Но ВКЛЮЧАЕМ модели в папке models/
+!models/**/*.pt
+
+# Файлы обучения
+runs/
+wandb/
+
+# ============================================
+# Datasets (большие объемы данных)
+# ============================================
+dataset/
+dataset_split/
+data/
+images/
+labels/
+
+# Но оставляем конфигурацию
+!dataset/*.yaml
+!data.yaml
+
+# ============================================
+# Results & Outputs
+# ============================================
+results/
+results_shelves/
+debug_result/
+backend/uploads/
+backend/results/
+*.avi
+*.mp4
+*.mov
+
+# Но сохраняем структуру папок
+!results/.gitkeep
+!backend/uploads/.gitkeep
+!backend/results/.gitkeep
+
+# ============================================
+# Node.js / React
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production build
+frontend/build/
+frontend/dist/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# ============================================
+# IDEs
+# ============================================
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Operating System
+# ============================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# ============================================
+# Documents (Word, PDF, etc.)
+# ============================================
+# Microsoft Office
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# PDF
+*.pdf
+
+# LibreOffice
+*.odt
+*.ods
+*.odp
+
+# Временные файлы Office
+~$*
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+*.out
+
+# ============================================
+# Archives
+# ============================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================
+# Temporary files
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ============================================
+# Docker
+# ============================================
+# Но НЕ игнорируем Dockerfile и docker-compose.yml
+docker-compose.override.yml
+
+# ============================================
+# Database
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# Secrets
+# ============================================
+.env.production
+secrets.yaml
+*.key
+*.pem
